@@ -14,7 +14,7 @@ A full-stack backend project built using Java Spring Boot that enables users to 
 🛠️ Tech Stack
 Backend: Java, Spring Boot
 Frameworks: Spring Web, Spring Data JPA, Spring Security
-Database: MySQL
+Database: MySql
 Build Tool: Maven
 Authentication: JWT (JSON Web Token)
 API Testing: Postman
